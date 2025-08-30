@@ -99,7 +99,7 @@ public class Main {
         var totalHours = 640;
         var individualHour = 8;
         double totalEmployees = totalHours / individualHour;
-        System.out.println("Всего работников в компании " + totalEmployees + " человек.");
+        System.out.println("Всего работников в компании " + totalEmployees + " человек. ");
         double newEmployees = totalEmployees + 94;
         double newTotalHours = totalHours / newEmployees;
         System.out.println("Если в компании работает " + totalEmployees + " человек, то всего " + newTotalHours + " часов работы может быть поделено между сотрудниками.");
